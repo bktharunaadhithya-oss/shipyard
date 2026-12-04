@@ -1,7 +1,18 @@
 
+import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import { notFound } from "next/navigation";
 import { products, getProduct } from "../../data/products";
+
+const Reviews = dynamic(() => import("./Reviews"), {
+  loading: () => (
+    <p className="reviews-loading">
+      Loading customer reviews...
+    </p>
+  ),
+});
 
 interface ProductPageProps {
   params: Promise<{
@@ -13,6 +24,26 @@ export function generateStaticParams() {
   return products.map((product) => ({
     id: product.id,
   }));
+}
+
+// Dynamic SEO metadata for each product
+export async function generateMetadata({
+  params,
+}: ProductPageProps): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return {
+      title: "Product Not Found | ShipYard",
+      description: "This product could not be found.",
+    };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.description,
+  };
 }
 
 export default async function ProductPage({
@@ -43,10 +74,13 @@ export default async function ProductPage({
             {product.badge}
           </span>
 
-          <img
+          <Image
             src={product.image}
             alt={product.name}
+            fill
+            sizes="(max-width: 768px) 100vw, 50vw"
             className="detail-image"
+            priority
           />
         </div>
 
@@ -91,6 +125,8 @@ export default async function ProductPage({
           </p>
         </div>
       </section>
+
+      <Reviews />
     </main>
   );
 }
