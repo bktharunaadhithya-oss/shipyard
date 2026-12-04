@@ -1,4 +1,5 @@
 
+import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "../data/products";
 
@@ -13,45 +14,33 @@ export default function ProductCard({ product }: ProductCardProps) {
         className="product-card-art"
         style={{ backgroundColor: product.accentSoft }}
       >
-        <img
+        <Image
           src={product.image}
           alt={product.name}
+          fill
+          sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 25vw"
           className="product-image"
         />
 
         <div className="product-image-overlay" />
 
         <span className="product-badge">{product.badge}</span>
-
-        <span className="product-art-category">
-          {product.category}
-        </span>
-
+        <span className="product-art-category">{product.category}</span>
         <span className="product-card-arrow" aria-hidden="true">
           ↗
         </span>
       </div>
 
       <div className="product-card-content">
-        <div className="product-card-heading">
-          <div>
-            <span className="product-category">
-              {product.category}
-            </span>
-            <h2 className="product-name">{product.name}</h2>
-          </div>
-
-          <span className="product-price">${product.price}</span>
+        <div>
+          <p className="product-card-category">{product.category}</p>
+          <h3 className="product-card-name">{product.name}</h3>
+          <p className="product-card-tagline">{product.tagline}</p>
         </div>
 
-        <p className="product-tagline">{product.tagline}</p>
-
-        <div className="product-card-footer">
-          <span className="product-card-link">Discover product</span>
-          <span className="product-card-plus" aria-hidden="true">
-            +
-          </span>
-        </div>
+        <span className="product-card-price">
+          ₹{product.price.toLocaleString("en-IN")}
+        </span>
       </div>
     </Link>
   );
