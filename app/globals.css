@@ -2048,3 +2048,43 @@ body {
     transform: rotate(360deg);
   }
 }
+
+.error-screen {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.error-content {
+  max-width: 480px;
+}
+
+.error-content h1 {
+  color: #f5f5f5;
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 14px;
+}
+
+.error-content p {
+  color: #a5a5a5;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.error-content button {
+  padding: 13px 26px;
+  border: none;
+  border-radius: 999px;
+  background: #c6ff00;
+  color: #111;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.error-content button:hover {
+  transform: translateY(-2px);
+}
