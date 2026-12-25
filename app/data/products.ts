@@ -26,8 +26,7 @@ export const products: Product[] = [
     tagline: "Made for every move.",
     price: 129,
     category: "Sneakers",
-    image:
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1000&q=85",
+    image: "/products/velocity-x1.jpg",
     accent: "#FF684A",
     accentSoft: "#F7C8B8",
     badge: "BESTSELLER",
@@ -46,8 +45,7 @@ export const products: Product[] = [
     tagline: "Hear every little detail.",
     price: 199,
     category: "Audio",
-    image:
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1000&q=85",
+    image: "/products/sonic-pro.jpg",
     accent: "#C7F36B",
     accentSoft: "#DCE8C0",
     badge: "TOP RATED",
@@ -66,8 +64,7 @@ export const products: Product[] = [
     tagline: "Your world, at a glance.",
     price: 249,
     category: "Wearables",
-    image:
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1000&q=85",
+    image: "/products/orbit-watch.jpg",
     accent: "#8CB8FF",
     accentSoft: "#D5E3F7",
     badge: "NEW ARRIVAL",
@@ -86,8 +83,7 @@ export const products: Product[] = [
     tagline: "Small object. Big energy.",
     price: 89,
     category: "Gadgets",
-    image:
-      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1000&q=85",
+    image: "/products/pixel-cube.jpg",
     accent: "#B99BFF",
     accentSoft: "#E5D9FA",
     badge: "STAFF PICK",
@@ -106,8 +102,7 @@ export const products: Product[] = [
     tagline: "Comfort that keeps up.",
     price: 149,
     category: "Sneakers",
-    image:
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1000&q=85&sat=-45",
+    image: "/products/cloud-step.jpg",
     accent: "#FFB36B",
     accentSoft: "#F6E0C9",
     badge: "TRENDING",
@@ -126,8 +121,7 @@ export const products: Product[] = [
     tagline: "Your soundtrack. Anywhere.",
     price: 79,
     category: "Audio",
-    image:
-      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=1000&q=85",
+    image: "/products/echo-mini.jpg",
     accent: "#FF8FA3",
     accentSoft: "#F8D9DF",
     badge: "COMPACT FAVOURITE",
@@ -146,8 +140,7 @@ export const products: Product[] = [
     tagline: "Stay in your rhythm.",
     price: 119,
     category: "Wearables",
-    image:
-      "https://images.unsplash.com/photo-1557935728-e6d1eaabe558?w=1000&q=85",
+    image: "/products/pulse-band.jpg",
     accent: "#70D8C1",
     accentSoft: "#D1F0E8",
     badge: "EVERYDAY TECH",
@@ -166,8 +159,7 @@ export const products: Product[] = [
     tagline: "A cleaner kind of setup.",
     price: 59,
     category: "Gadgets",
-    image:
-      "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1000&q=85",
+    image: "/products/nova-dock.jpg",
     accent: "#F4D36B",
     accentSoft: "#F5EBC7",
     badge: "DESK ESSENTIAL",
